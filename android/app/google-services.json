@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "405410382572",
+    "project_id": "intern-learning-app",
+    "storage_bucket": "intern-learning-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:405410382572:android:749e582d5316c243161bc9",
+        "android_client_info": {
+          "package_name": "com.example.internee_learningapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnOZ0SH1nzcHWog3F_goydhq_d5V4hCvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
